@@ -1,0 +1,9 @@
+login_time_deviation,geolocation_change,device_mismatch,typing_pattern_change,fake_login
+1,1,1,1,1
+0,0,0,0,0
+1,0,1,0,1
+0,0,1,0,0
+1,1,0,1,1
+0,1,0,0,0
+1,1,1,0,1
+0,0,0,1,0

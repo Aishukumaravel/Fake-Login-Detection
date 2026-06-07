@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LoginGuard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>LoginGuard</h1>
+
+    <form action="/predict" method="post">
+
+        <label>Login Time Deviation</label>
+        <input type="number" name="login_time">
+
+        <label>Geolocation Change</label>
+        <input type="number" name="geo">
+
+        <label>Device Mismatch</label>
+        <input type="number" name="device">
+
+        <label>Typing Pattern Change</label>
+        <input type="number" name="typing">
+
+        <button type="submit">
+            Detect Login
+        </button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</div>
+
+</body>
+</html>
